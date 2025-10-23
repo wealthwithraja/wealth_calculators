@@ -10,4 +10,10 @@ git add .
 git commit -m "$COMMIT_MSG"
 
 # Push to origin/master
-git push origin master
+git push origin main
+
+git branch
+
+git branch -M main
+
+git push -u origin main
